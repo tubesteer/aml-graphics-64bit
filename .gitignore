@@ -1,0 +1,38 @@
+# Android NDK
+libs/
+obj/
+*.o
+*.so
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+*.apk
+*.ap_
+*.dex
+
+# Local properties
+local.properties
+
+# Gradle
+.gradle/
+build/
+
+# Node modules
+node_modules/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Temporary files
+*.tmp
+*.temp
